@@ -1,6 +1,6 @@
 # Trademarks
 
-Source file: `2026-11-25_MasterTrademarkFilingChart.xlsx` — imported 2026-11-25.
+Source file: `2026-12-01_MasterTrademarkFilingChart.xlsx` — imported 2026-12-01.
 Total records: 277.
 
 Fields preserve the original wording from the Master Trademark Filing Chart. Rows flagged **Needs Review** have missing, unclear, duplicate, or conflicting source data and must not be silently corrected — see the reason(s) given.
@@ -370,8 +370,8 @@ Fields preserve the original wording from the Master Trademark Filing Chart. Row
 | Chamonix | Registered | 93001.008 | 99751108 | 8539740 | 2026-04-28T00:00:00 | 2026-11-10T00:00:00 | April & Ashley |  |
 | Dancing in the Dark | Registered | 93001.009 | 97330474 | 7042042 | 2022-03-25T00:00:00 | 2023-05-02T00:00:00 | April & Ashley |  |
 | Fleur de Lumière | Pending | 93001.01 | 99751123 | NYA | 2026-04-08T00:00:00 | NYA | April & Ashley |  |
-| Garden Julietta Cream | Pending | 93001.011 | 99751146 | NYA | 2026-04-08T00:00:00 | NYA | April & Ashley |  |
-| Jardin Couture | Pending | 93001.012 | 99751166 | NYA | 2026-04-08T00:00:00 | NYA | April & Ashley |  |
+| Garden Julietta Cream | Registered | 93001.011 | 99751146 | 8567206 | 2026-04-08T00:00:00 | 2026-12-01T00:00:00 | April & Ashley |  |
+| Jardin Couture | Registered | 93001.012 | 99751166 | 8567208 | 2026-04-08T00:00:00 | 2026-12-01T00:00:00 | April & Ashley |  |
 | Julie Andrews | DO NOT FILE | DO NOT FILE |  |  |  |  | April & Ashley |  |
 | Le Temps des Cerises | Pending | 93001.027 | 50173919 | NYA | 2026-10-21T00:00:00 | NYA |  |  |
 | Marc Chagall | Pending | 93001.013 | 99785477 | NYA | 2026-04-24T00:00:00 | NYA | April & Ashley |  |

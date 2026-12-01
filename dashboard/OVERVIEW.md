@@ -1,14 +1,14 @@
 # Rose Watch — Overview
 
-Dashboard last regenerated: 2026-12-01 06:06 MST
+Dashboard last regenerated: 2026-12-01 16:17 MST
 
 ## Trademark chart summary
 
-- Total trademark records: 277 (source: `2026-11-25_MasterTrademarkFilingChart.xlsx`, imported 2026-11-25)
+- Total trademark records: 277 (source: `2026-12-01_MasterTrademarkFilingChart.xlsx`, imported 2026-12-01)
   - To Be Filed: 86
   - Uncategorized/Needs Review: 82
-  - Pending: 54
-  - Registered: 44
+  - Pending: 52
+  - Registered: 46
   - Not Applicable: 6
   - Abandoned: 4
   - Do Not File: 1
@@ -17,7 +17,7 @@ Dashboard last regenerated: 2026-12-01 06:06 MST
 
 ## Known sites
 
-- Known reseller sites on roster: 21 (source: `2026-11-18_ListofIPInfringements.xlsx`, imported 2026-11-25)
+- Known reseller sites on roster: 21 (source: `2026-11-18_ListofIPInfringements.xlsx`, imported 2026-12-01)
 - Status: not yet crawled under the Rose Watch case-tracking system (see Data Sources for details).
 
 ## Cases
