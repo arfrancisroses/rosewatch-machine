@@ -20,7 +20,7 @@
   "match_explanation": "The product title normalises exactly to the chart name \"Jardin Couture\".",
   "review_status": "New",
   "first_date_found": "2026-11-19 06:06 MST (America/Phoenix)",
-  "last_verified": "2026-12-01 06:05 MST (America/Phoenix)",
+  "last_verified": "2026-12-02 06:06 MST (America/Phoenix)",
   "screenshot_captured_at": "2026-11-19 06:11 MST (America/Phoenix)",
   "units_in_stock_at_capture": null,
   "seller_sku": null,
@@ -117,6 +117,10 @@
       "date": "2026-12-01 16:14 MST (America/Phoenix)",
       "action": "Chart status changed: Pending -> Registered",
       "details": "The Master Trademark Filing Chart supplied by the user on 2026-12-01 (2026-12-01_MasterTrademarkFilingChart.xlsx) moves \"Jardin Couture\" from Pending to Registered. Registration number 8567208, registered 2026-12-01. Owner/breeder as the chart records it: Société Nouvelle Pépinières et Roseraies Georges Delbard SAS. Only the chart status and the application/registration numbers changed. The match classification is untouched -- a registration does not make a title match any stronger or weaker -- and no evidence, review status, screenshot, price, title or case number was altered. This remains a potential lead for Francis Roses or counsel to review, not a finding of infringement."
+    },
+    {
+      "date": "2026-12-02 06:06 MST (America/Phoenix)",
+      "action": "Re-verified present in site catalog feed during scheduled daily run."
     }
   ]
 }

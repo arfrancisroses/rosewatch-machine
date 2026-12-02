@@ -1,0 +1,218 @@
+{
+  "_readme": "Per-run monitoring log, one file per calendar day (America/Phoenix), used to generate the Daily PDF Report. Distinct from cases.json, which is the permanent case/review-queue index.",
+  "run_date": "2026-12-02",
+  "generated_at": "2026-12-02 06:07 MST (America/Phoenix)",
+  "_run_note": "Fifty-eighth scheduled run, and the first under the chart ingested 2026-12-01 (277 records, 275 matchable names). ONE NEW FINDING, the first since 2026-11-19: Kisaki Plant's \"Rose 'Bella Trendsetter' 潮流贝拉\" became KISAKIPLAN-015. Its chart entry is TO BE FILED, which carries NO ENFORCEABLE RIGHT, and nothing about it may be read as a finding of infringement. Match classification Strong -- the full chart name appears as a phrase inside a longer title. USD 66.99, sold as a \"5Gal Live Plant\". Its own class line reads \"Spray Cut Rose / Floribunda Shrub Rose\"; the cut-roses rule correctly kept it as a case, because the listing is plainly a live plant and the plant side wins. Screenshot captured and verified by eye as the listing it claims. Kisaki Plant's catalog grew 384 -> 394 products; this was the only one of the ten additions that matched. The two newly registered marks from yesterday's chart, Garden Julietta Cream and Jardin Couture, matched nothing new today -- Jardin Couture's only case (REDLANDRAN-030) already existed and now carries Registered. BOTH COVERAGE GAPS PERSIST. Flower Meadow Dream failed with HTTP 502 for a FOURTH consecutive run and Xavian's Roses was refused for a TENTH. 22 cases unchecked against 14 on a normal day; held dates are 7 days old for Flower Meadow Dream's eight and 14 days for Xavian's nine. Nothing on either is reported as present or removed and no workaround has been attempted at any point.",
+  "sites": [
+    {
+      "company": "Bloom Ladies Roses",
+      "url": "https://www.bloomladiesroses.com/shop",
+      "accessible": true,
+      "platform": "Squarespace",
+      "product_pages_reviewed": 154,
+      "notes": null
+    },
+    {
+      "company": "Bloomora Roses",
+      "url": "https://www.facebook.com/profile.php?id=61591662794131",
+      "accessible": false,
+      "platform": "Facebook",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "Commerce Farms",
+      "url": "https://www.etsy.com/shop/CommerceFarms",
+      "accessible": false,
+      "platform": "Etsy",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "Ergonzy / Ergonzi",
+      "url": "https://ergongzy.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 520,
+      "notes": null
+    },
+    {
+      "company": "Ergonzy / Ergonzi",
+      "url": "https://www.etsy.com/shop/Ergongzi",
+      "accessible": false,
+      "platform": "Etsy",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "Flower Meadow Dream",
+      "url": "https://www.myroseworld.com/",
+      "accessible": false,
+      "platform": null,
+      "product_pages_reviewed": 0,
+      "notes": "FOURTH consecutive run failing with HTTP 502 Bad Gateway at the egress proxy's CONNECT stage, scheduled pass and re-pull. Proxy healthy -- another tracked site returned HTTP 200 through it minutes later. Not a refusal (that is a 403). Served every run 2026-10-20 to 2026-11-26. 8 cases unchecked, dates now 7 days old."
+    },
+    {
+      "company": "GCM Ranch",
+      "url": "https://www.etsy.com/shop/GcmRanch",
+      "accessible": false,
+      "platform": "Etsy",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "High Garden",
+      "url": "https://highgardenroses.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 671,
+      "notes": null
+    },
+    {
+      "company": "Hillside Rose Farm",
+      "url": "https://www.hillsiderosefarm.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 152,
+      "notes": null
+    },
+    {
+      "company": "Huniu Rose Garden",
+      "url": "https://huniurosegarden.ca/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 319,
+      "notes": null
+    },
+    {
+      "company": "Jessie's Roses",
+      "url": "https://www.jessiesrose.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 0,
+      "notes": null
+    },
+    {
+      "company": "Jessie's Roses",
+      "url": "https://www.etsy.com/shop/JessiesRoseUSA",
+      "accessible": false,
+      "platform": "Etsy",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "Kate Roses",
+      "url": "https://www.kateroses.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 145,
+      "notes": null
+    },
+    {
+      "company": "Kisaki Plant",
+      "url": "https://kisakiplant.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 394,
+      "notes": "394 products, up from 384 on 2026-12-01. One of the ten additions matched the chart and became KISAKIPLAN-015."
+    },
+    {
+      "company": "Mola Rose",
+      "url": "https://molarose.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 798,
+      "notes": null
+    },
+    {
+      "company": "Muse Roses",
+      "url": "https://museroses.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 798,
+      "notes": null
+    },
+    {
+      "company": "One Love",
+      "url": "https://oneloveroseandgardens.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 864,
+      "notes": null
+    },
+    {
+      "company": "Redland Ranch Roses",
+      "url": "https://redlandranchroses.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 2135,
+      "notes": null
+    },
+    {
+      "company": "Rose Explosion",
+      "url": "https://roseexplosion.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 1487,
+      "notes": null
+    },
+    {
+      "company": "Springland Flowers",
+      "url": "https://springlandflowers.com/",
+      "accessible": true,
+      "platform": "Shopify",
+      "product_pages_reviewed": 114,
+      "notes": null
+    },
+    {
+      "company": "Winter Sonata",
+      "url": "https://www.facebook.com/winter.sonata.594800/",
+      "accessible": false,
+      "platform": "Facebook",
+      "product_pages_reviewed": 0,
+      "notes": "No open product feed and unreachable from this environment; a coverage gap, never clean."
+    },
+    {
+      "company": "Xavian's Roses",
+      "url": "https://xaviansroses.com/",
+      "accessible": false,
+      "platform": null,
+      "product_pages_reviewed": 0,
+      "notes": "Firewall closes the connection with no HTTP response to any request carrying the Rose Watch user-agent. TENTH consecutive scheduled run refused. 9 cases unchecked, dates now 14 days old. No workaround attempted."
+    },
+    {
+      "company": "Your Roses",
+      "url": "https://your-roses.com/",
+      "accessible": true,
+      "platform": "WordPress/WooCommerce",
+      "product_pages_reviewed": 1779,
+      "notes": null
+    }
+  ],
+  "total_sites_on_roster": 21,
+  "total_urls_on_roster": 23,
+  "urls_accessible": 15,
+  "urls_inaccessible": 8,
+  "total_product_pages_reviewed": 10330,
+  "active_trademark_matches_found": 1,
+  "active_trademark_matches_by_status": {
+    "To Be Filed": 1
+  },
+  "cases_created_this_run": 1,
+  "cases_reverified_this_run": 491,
+  "cases_no_longer_listed_this_run": [
+    "KATEROSES-001",
+    "HILLSIDERO-004",
+    "SPRINGLAND-004"
+  ],
+  "cases_returned_this_run": [],
+  "cases_unchecked_this_run": 22,
+  "matches_held_pending_case_creation": 0,
+  "review_queue_entries_this_run": 0,
+  "cut_roses_only_this_run": 0,
+  "screenshots_on_file": 467,
+  "screenshot_gaps": 50,
+  "screenshot_limitation": "467 of 517 cases carry a screenshot; 50 do not. The new case KISAKIPLAN-015 was captured the day it was found and verified by eye as the listing it claims, so the gap count is unchanged. The gaps are 44 High Garden (the seller blanks its pages for automated browsers; capturable only by the user), 3 Flower Meadow Dream (listings the seller removed in October, HTTP 404 -- unrelated to that site being unreachable this week) and 3 One Love (membership login wall, not bypassed). Registered coverage is 94 of 98: HIGHGARDEN-011, -018, -024 and ONELOVEROS-002. The 98 includes REDLANDRAN-030, which became Registered under yesterday's chart and already had a screenshot.",
+  "dashboard_updated": true,
+  "dashboard_url": "https://claude.ai/code/artifact/16e0d5da-a772-4f6c-81b7-80697febeeb1"
+}
