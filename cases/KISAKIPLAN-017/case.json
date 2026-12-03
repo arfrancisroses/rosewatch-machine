@@ -1,0 +1,85 @@
+{
+  "case_number": "KISAKIPLAN-017",
+  "site_code": "KISAKIPLAN",
+  "variety": "Pink 'n Pretty",
+  "matched_trademark": "Pink 'n Pretty",
+  "trademark_status": "Pending",
+  "trademark_status_as_written": "Pending",
+  "trademark_application_or_registration_no": "App. Ser. No. 50052002 (Reg. No.: N/A)",
+  "breeder": "Jan Spek Rozen",
+  "seller_name": "Kisaki Plant",
+  "website_domain": "kisakiplant.com",
+  "product_url": "https://kisakiplant.com/products/pink-n-pretty",
+  "exact_product_title": "Rosa 'Pink 'n Pretty' 粉红美丽",
+  "quoted_text": "🌹Product Details 📛 Name: Pink 'n Pretty / 粉红美丽 / ピンク プリティ 🇳🇱 Origin: Premium Dutch Selection 🌿 Class: Cut Shrub Rose 🌴 Height: 2.6 – 4 ft / 80 – 120 cm 🌺 Flower Size: 2.4\" - 3.1\" / 6 - 8 cm 🎨 Color: Saturated Deep Hot Pink to Cherry-Red 👃 Fragrance: Light — Subtle, fresh tea scent that stays clean and gentle indoors. 🌤️ Best Feature: Ruffled Deep Hot Pink Blooms & 8–12 Day Vase Life ☃️ Hardiness Zones: 5 - 9 (Down...",
+  "price": "66.99",
+  "currency": "USD",
+  "price_note": null,
+  "quantity_or_form": "5Gal Live Plant",
+  "match_classification": "Strong",
+  "match_explanation": "The product title contains the full chart name \"Pink 'n Pretty\" as a phrase, inside a longer title.",
+  "review_status": "New",
+  "first_date_found": "2026-12-03 06:05 MST (America/Phoenix)",
+  "last_verified": "2026-12-03 06:06 MST (America/Phoenix)",
+  "screenshot_captured_at": "2026-12-03 06:06 MST (America/Phoenix)",
+  "units_in_stock_at_capture": null,
+  "seller_sku": null,
+  "page_publication_date": "Date not available on page",
+  "page_update_date": "Date not available on page",
+  "seller_location": {
+    "country": "United States",
+    "state_or_region": "Texas",
+    "city": "Kerens",
+    "source": "Not confirmed directly this run -- the site's own About page returned 404. Carried over from prior known-sites research (data/known_sites.json).",
+    "estimated": true
+  },
+  "website_host": {
+    "hosting_platform": "Shopify, Inc. (confirmed via live products.json feed)",
+    "cdn_or_proxy": null,
+    "server_ip": "23.227.38.65",
+    "ip_geolocation": "Not separately geolocated this run (same Shopify-assigned IP block as other sites on this roster).",
+    "registrar": "Not available -- WHOIS lookup services were blocked by this session's network policy.",
+    "estimated": true
+  },
+  "evidence_screenshots": [
+    {
+      "file": "cases/KISAKIPLAN-017/screenshots/KISAKIPLAN-017_2026-12-03_0606.png",
+      "captured_at": "2026-12-03 06:06 MST (America/Phoenix)",
+      "source_url": "https://kisakiplant.com/products/pink-n-pretty",
+      "viewport_width_px": 1400,
+      "full_page": true,
+      "bytes": 3001633,
+      "product_image_box": {
+        "x": 151,
+        "y": 488.890625,
+        "w": 603,
+        "h": 803.984375,
+        "detail_bottom": 5603.125,
+        "dpr": 1
+      },
+      "images_total": 27,
+      "images_failed_to_load": 10,
+      "capture_method": "Headless Chromium via Playwright, rendered through this environment's egress proxy. Full-page capture at the URL shown.",
+      "page_modifications": "Newsletter/cookie overlays hidden before capture so they did not cover the listing; dismissed: shopify-chat.needsclick. No listing content was altered, added or removed.",
+      "image_load_note": "10 of 27 images on the page did not load and appear blank in this capture. Their host is refused by this environment's network policy, not by the seller. The capture is kept for its text, price and layout; it is not a complete picture of the listing as a buyer saw it."
+    }
+  ],
+  "access_or_research_limitations": [],
+  "investigator_notes": "Found by the daily catalog crawl on 2026-12-03, which matches product titles against every name in the Master Trademark Filing Chart rather than Registered and Pending only (user instruction, 2026-09-18). This record's chart entry is \"Pending\". The product title contains the full chart name \"Pink 'n Pretty\" as a phrase, inside a longer title.",
+  "history": [
+    {
+      "date": "2026-12-03 06:05 MST (America/Phoenix)",
+      "action": "Case created",
+      "details": "Created from that day's crawl; chart status carried through unchanged."
+    },
+    {
+      "date": "2026-12-03 06:06 MST (America/Phoenix)",
+      "action": "Evidence screenshot captured",
+      "details": "Full-page capture of https://kisakiplant.com/products/pink-n-pretty saved to cases/KISAKIPLAN-017/screenshots/KISAKIPLAN-017_2026-12-03_0606.png (3,001,633 bytes)."
+    },
+    {
+      "date": "2026-12-03 06:06 MST (America/Phoenix)",
+      "action": "Re-verified present in site catalog feed during scheduled daily run."
+    }
+  ]
+}

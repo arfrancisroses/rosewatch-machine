@@ -132,6 +132,11 @@
       "date": "2026-12-02 06:06 MST (America/Phoenix)",
       "action": "Not verified today -- seller's catalog unreachable",
       "details": "xaviansroses.com again closed the connection with no HTTP response to a request carrying the Rose Watch user-agent -- TENTH consecutive scheduled run refused. Last Verified on this case is now 14 days old. The listing was NOT checked and is NOT reported as present or as removed; Last Verified is unchanged. No workaround was attempted."
+    },
+    {
+      "date": "2026-12-03 06:06 MST (America/Phoenix)",
+      "action": "Not verified today -- seller's catalog unreachable",
+      "details": "xaviansroses.com again closed the connection with no HTTP response to a request carrying the Rose Watch user-agent -- ELEVENTH consecutive scheduled run refused. Last Verified on this case is now 15 days old. The listing was NOT checked and is NOT reported as present or as removed; Last Verified is unchanged. No workaround was attempted."
     }
   ],
   "listing_availability_at_capture": "IN STOCK / PICKUP ONLY"
