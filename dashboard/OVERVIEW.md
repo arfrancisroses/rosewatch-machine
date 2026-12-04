@@ -1,6 +1,6 @@
 # Rose Watch — Overview
 
-Dashboard last regenerated: 2026-12-03 06:07 MST
+Dashboard last regenerated: 2026-12-04 06:05 MST
 
 ## Trademark chart summary
 
@@ -24,7 +24,7 @@ Dashboard last regenerated: 2026-12-03 06:07 MST
 
 - Active cases (matched Registered/Pending trademarks): 519
 - Review-queue entries (matched other statuses): 0
-- Last monitoring run completed: 2026-12-03T06:07:14-07:00
+- Last monitoring run completed: 2026-12-04T06:05:35-07:00
 
 ## Sections
 

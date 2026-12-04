@@ -217,6 +217,11 @@
       "date": "2026-12-03 06:06 MST (America/Phoenix)",
       "action": "Not verified today -- seller's catalog unreachable",
       "details": "www.myroseworld.com again failed with HTTP 502 Bad Gateway at the egress proxy's CONNECT stage -- FIFTH consecutive run, scheduled pass and re-pull. The proxy was healthy: kisakiplant.com returned HTTP 200 through it minutes later. A 502 is not a refusal; the connection was attempted and the upstream did not answer. The site served every run from 2026-10-20 to 2026-11-26. Last Verified on this case is now 8 days old. The listing was NOT checked and is NOT reported as present or as removed; Last Verified is unchanged. No workaround was attempted."
+    },
+    {
+      "date": "2026-12-04 06:05 MST (America/Phoenix)",
+      "action": "Not verified today -- seller's catalog unreachable",
+      "details": "www.myroseworld.com again failed with HTTP 502 Bad Gateway at the egress proxy's CONNECT stage -- SIXTH consecutive run, scheduled pass and re-pull. The proxy was healthy: kisakiplant.com returned HTTP 200 through it minutes later. A 502 is not a refusal; the connection was attempted and the upstream did not answer. The site served every run from 2026-10-20 to 2026-11-26. Last Verified on this case is now 9 days old. The listing was NOT checked and is NOT reported as present or as removed; Last Verified is unchanged. No workaround was attempted."
     }
   ]
 }

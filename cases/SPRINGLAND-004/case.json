@@ -313,6 +313,11 @@
       "date": "2026-12-03 06:06 MST (America/Phoenix)",
       "action": "Listing still removed (HTTP 404)",
       "details": "Springland Flowers served 114 products today and this listing was not among them; its own URL returns HTTP 404, checked directly today. A restated removal."
+    },
+    {
+      "date": "2026-12-04 06:05 MST (America/Phoenix)",
+      "action": "Listing still removed (HTTP 404)",
+      "details": "Springland Flowers served 114 products today and this listing was not among them; its own URL returns HTTP 404, checked directly today. A restated removal."
     }
   ]
 }
